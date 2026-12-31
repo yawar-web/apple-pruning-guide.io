@@ -1,0 +1,184 @@
+{
+ "ui": {
+  "home": "Home",
+  "lessons": "Lessons",
+  "camera": "Camera",
+  "calendar": "Calendar",
+  "tools": "Tools",
+  "quiz": "Quiz",
+  "glossary": "Glossary",
+  "settings": "Settings",
+  "search": "Search",
+  "read": "Read aloud",
+  "done": "Mark as done",
+  "start": "Open camera",
+  "capture": "Capture",
+  "save": "Save photo",
+  "share": "Share",
+  "print": "Print cheat sheet"
+ },
+ "lessons": [
+  [
+   "Why and when to prune",
+   "Pruning lets in light and air, improves fruit size and colour, reduces disease and builds a strong shape. Do the main pruning in late winter while trees are dormant, after the worst frost. Summer pruning removes water sprouts and calms vigour. Never prune in wet weather: rain spreads fungi and bacteria into fresh cuts."
+  ],
+  [
+   "The 4 D rule",
+   "Remove first: Dead, Damaged, Diseased and Deranged (crossing, rubbing or wrongly placed) wood."
+  ],
+  [
+   "How to cut",
+   "Thinning cut: remove a whole branch at its origin. Heading cut: shorten a branch just above an outward bud, sloping away from the bud. Bench cut: cut an upright limb back to a flatter side branch. Cut just outside the branch collar. No stubs and no flush cuts.\nLarge limb, three cuts: 1) undercut about 30 cm from the trunk, 2) cut from above a little farther out so the limb drops, 3) remove the stub just outside the collar."
+  ],
+  [
+   "Tree ages",
+   "Planting year: head the young tree at about 70–90 cm, unless using a spindle system with a feathered tree. Years 2–3: keep one leader and choose well spaced scaffolds at 45–60° from the trunk. Young bearing: prune lightly and keep fruiting spurs. Mature: thin to let light in and renew old wood. Old trees: renovate over 3 years or more, removing no more than about a quarter to a third of the living crown each year."
+  ],
+  [
+   "Training systems",
+   "Central leader: one trunk with tiers of scaffolds. Open centre: 3–4 main limbs, open middle. Modified leader: a central leader topped once scaffolds are set. Espalier: flat tiers on wires. High density spindle: narrow tree with support; bend branches down and remove thick ones."
+  ],
+  [
+   "Branches to know",
+   "Leader: main upright stem. Scaffold: main limb. Lateral: side branch. Water sprout: upright shoot from trunk or limb. Sucker: shoot from the roots or below the graft, remove at its base. Spur: short knobbly fruiting shoot, keep it."
+  ],
+  [
+   "Disease and wounds",
+   "Fire blight: cut at least 20–30 cm below visible infection in dry weather and disinfect between cuts. Canker: cut back to healthy wood, or pare out on big limbs. Apple scab: open the canopy and clear fallen leaves. Powdery mildew: snip off white, distorted shoot tips. Burn or remove infected wood where local rules allow. For wound paste, follow your local horticulture department."
+  ],
+  [
+   "Tools and safety",
+   "Hand pruners for thin shoots, loppers for medium wood, saw for thick limbs, pole pruner for height. Keep them sharp. Disinfect with 70% alcohol. Wear gloves and eye protection, use a stable ladder, and stay well away from power lines."
+  ],
+  [
+   "Kashmir and Himachal",
+   "Prune in the dormant season, preferably after the severest cold (often February to early March; later at high altitude). Before heavy snow, support weak limbs; shake off snow gently and saw broken limbs cleanly. Common varieties include Delicious types, American (Ambri is the traditional Kashmiri apple) and Golden. Spur types need lighter pruning. Confirm timing with SKUAST-K or your horticulture university."
+  ],
+  [
+   "Common mistakes",
+   "Topping the tree, removing too much at once, leaving stubs, flush cuts, narrow crotches, cutting off spurs and using dirty tools."
+  ],
+  [
+   "Glossary",
+   "Branch collar: swollen ring where a branch joins. Dormant: resting, leafless. Vigour: strength of growth. Crotch: angle between branch and trunk. Graft union: where variety joins rootstock."
+  ],
+  [
+   "FAQ",
+   "Can I prune in autumn? Better not: wounds face cold and wet. Should I seal cuts? Usually not; follow local advice. My tree has no fruit, why? Heavy pruning, shade, young age, frost or poor pollination can all cause it."
+  ]
+ ],
+ "scen": [
+  [
+   "Crossing branch",
+   "Remove the weaker or worse placed branch just outside its collar."
+  ],
+  [
+   "Water sprout",
+   "Remove it at its base. Keep one only to fill a gap."
+  ],
+  [
+   "Dead branch",
+   "Cut back to living wood, just outside the collar."
+  ],
+  [
+   "Large limb",
+   "Use three cuts: undercut, top cut farther out, then the collar cut."
+  ],
+  [
+   "Young leader",
+   "Keep one leader. Remove or bend down rivals."
+  ]
+ ],
+ "quiz": [
+  [
+   "When is the main pruning done?",
+   [
+    "Late winter",
+    "During rain",
+    "At harvest"
+   ],
+   0
+  ],
+  [
+   "Where do you cut a branch?",
+   [
+    "Flush with trunk",
+    "Just outside the collar",
+    "Leaving a long stub"
+   ],
+   1
+  ],
+  [
+   "Good scaffold angle from trunk?",
+   [
+    "10–20°",
+    "45–60°",
+    "120°"
+   ],
+   1
+  ],
+  [
+   "Which is one of the 4 Ds?",
+   [
+    "Diseased",
+    "Dense",
+    "Delicious"
+   ],
+   0
+  ],
+  [
+   "First cut on a heavy limb?",
+   [
+    "Top cut",
+    "Undercut",
+    "Collar cut"
+   ],
+   1
+  ],
+  [
+   "What should you keep?",
+   [
+    "Suckers",
+    "Fruiting spurs",
+    "Dead wood"
+   ],
+   1
+  ],
+  [
+   "A heading cut…",
+   [
+    "shortens a branch",
+    "removes the tree",
+    "cuts roots"
+   ],
+   0
+  ],
+  [
+   "Disinfect tools with…",
+   [
+    "muddy water",
+    "70% alcohol",
+    "sugar water"
+   ],
+   1
+  ],
+  [
+   "Sucker grows from…",
+   [
+    "roots or rootstock",
+    "fruit",
+    "leaf tip"
+   ],
+   0
+  ],
+  [
+   "Old trees are renovated…",
+   [
+    "in one day",
+    "over 3 years or more",
+    "never"
+   ],
+   1
+  ]
+ ]
+}
