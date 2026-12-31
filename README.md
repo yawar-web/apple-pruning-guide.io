@@ -13,3 +13,14 @@ Upload, then raise the cache version in sw.js if replacing a file. A recording i
 ## Photo check model
 Train a Teachable Machine image model with classes: water sprout, crossing branch, dead wood, scab, fire blight, powdery mildew, healthy.
 Export TensorFlow.js and put model.json, weights.bin, metadata.json in assets/model/. Open it once online to save it for offline use. Test it with an expert.
+
+## Upload to GitHub Pages
+In the repository: Add file > Upload files, drag in the unzipped contents (keep the assets folders), Commit. Settings > Pages > Deploy from a branch > main, / (root).
+
+## Custom domain
+1. Buy a domain. In Settings > Pages > Custom domain, enter it (for example www.yourdomain.com) and Save.
+2. At your DNS provider add a CNAME record: name www, value yawar-web.github.io (no repository name). For a bare domain, add the A records listed in GitHub's Pages documentation.
+3. Wait for the DNS check to pass, then tick Enforce HTTPS.
+
+## Phone number
+Search v3.js for PHONE PLACEHOLDER and replace the marked text.
