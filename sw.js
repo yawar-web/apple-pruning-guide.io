@@ -1,1 +1,4 @@
-const C='apg-v2',F=["./", "index.html", "manifest.json", "style.css", "app.js", "config.js", "ai-vision.js", "192.png", "512.png", "en.json", "hi.json", "ur.json", "ks.json"];self.oninstall=e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.onfetch=e=>e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));
+const C='apg-v3',F=['./','index.html','manifest.json','style.css','add.css','config.js','app.js','care.js','audio.js','ai-vision.js','ai-chat.js','addon.js','en.json','hi.json','ur.json','ks.json','192.png','512.png'];
+self.oninstall=e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>skipWaiting()));
+self.onactivate=e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('apg-')&&x!=C).map(x=>caches.delete(x)))).then(()=>clients.claim()));
+self.onfetch=e=>{if(e.request.method!='GET')return;e.respondWith(caches.match(e.request).then(h=>h||fetch(e.request).then(r=>{if(r.status==200){const c=r.clone();caches.open(C).then(x=>x.put(e.request,c))}return r})))};
