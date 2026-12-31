@@ -40,7 +40,7 @@ img.onload=()=>{x.drawImage(img,(o.left-r.left)*k,(o.top-r.top)*k,o.width*k,o.he
 const pt=e=>{const b=c.getBoundingClientRect();return[(e.clientX-b.left)*c.width/b.width,(e.clientY-b.top)*c.height/b.height]};
 c.onpointerdown=e=>{x.strokeStyle='#ff0';x.lineWidth=c.width/120;x.beginPath();x.moveTo(...pt(e));c.onpointermove=m=>{x.lineTo(...pt(m));x.stroke()};c.onpointerup=c.onpointercancel=()=>c.onpointermove=null}};
 $('#sv').onclick=()=>{if(!cv)return;const a=document.createElement('a');a.href=cv.toDataURL('image/png');a.download='pruning.png';a.click()}}
-async function load(c){const l=LANGS.find(x=>x.code==c)||LANGS[0];E||=await(await fetch('lang/en.json')).json();T=await(await fetch(`lang/${l.code}.json`)).json();put('lang',l.code);$('#lang').value=l.code;document.documentElement.lang=l.code;document.documentElement.dir=l.dir;show(page)}
+async function load(c){const l=LANGS.find(x=>x.code==c)||LANGS[0];E||=await(await fetch('en.json')).json();T=await(await fetch(`${l.code}.json`)).json();put('lang',l.code);$('#lang').value=l.code;document.documentElement.lang=l.code;document.documentElement.dir=l.dir;show(page)}
 $('#lang').innerHTML=LANGS.map(l=>`<option value="${l.code}">${l.name}</option>`).join('');$('#lang').onchange=e=>load(e.target.value);
 document.body.className=get('cls','');document.documentElement.style.fontSize=get('fs',100)+'%';
 load(get('lang','en')).then(()=>{if(!get('lang_seen')){put('lang_seen',1);$('#main').insertAdjacentHTML('afterbegin','<p><b>Choose your language / भाषा / زبان ↑</b></p>')}});
