@@ -28,14 +28,14 @@ function settings(M){const c=$('#lang').value,H=HEAD[c=='ks'?'ur':c];M.innerHTML
  group(5);const info=el('p','Content version: '+(ver()??'not downloaded'));sec.append(info);
  navigator.storage?.estimate().then(s=>info.textContent+=` · Storage used: ${(s.usage/1048576).toFixed(1)} MB`);
  button('Check for updates',()=>show('updates'));button('Clear app cache',async e=>{if(!navigator.onLine){e.target.textContent='Connect to the internet first';return}for(const k of await caches.keys())if(k.startsWith('apg-'))await caches.delete(k);location.reload()});
- group(6);sec.append(el('p','Settings and progress stay on this phone. Online assistant questions are sent to an AI service. Voice input may use your browser maker’s online service. The camera is used only when you start it.'));
+ group(6);sec.append(el('p','Settings and progress stay on this phone. Online assistant questions are sent to an AI service. Weather requests send your town name or approximate location to Open-Meteo. Voice input may use your browser maker’s online service. The camera is used only when you start it.'));
  button('Export my data',()=>{const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({...localStorage})],{type:'application/json'}));a.download='orchard-backup.json';a.click()});
  const imp=el('input');imp.type='file';imp.accept='.json';imp.onchange=async()=>{try{const d=JSON.parse(await imp.files[0].text());const ok=[...DATA_KEYS.filter(k=>!k.startsWith('pack')),'theme','hc','bold','bigb','lefty','simple','still','green','serif','wide-lines','fs','vrate','vol','auto','nomic','orchard','trees','land','landunit','place','altitude','tank','dunit','nohist','offline'];ok.forEach(k=>{if(typeof d[k]=='string'){JSON.parse(d[k]);localStorage[k]=d[k]}});location.reload()}catch{alert('This is not a valid backup file.')}};row('Restore from a backup',imp);
  button('Delete all my data',()=>{if(confirm('Delete everything saved by this app on this phone?')){localStorage.clear();location.reload()}});
  group(7);sec.append(el('p','Tap a photo card on Home to open a topic. Tap 🔊 to listen.'));
  button('Contact or report a problem',()=>location.href='mailto:yawarabbasdar78@gmail.com?subject=Apple%20Pruning%20Guide');
  button('Share the app',()=>{const url=new URL('./',location.href).href;navigator.share?navigator.share({url}).catch(()=>{}):navigator.clipboard?.writeText(url)});
- sec.append(el('p','Version 7 · © 2026 Yawar Abbas Dar. All rights reserved.'));
+ sec.append(el('p','Version 8 · © 2026 Yawar Abbas Dar. All rights reserved.'));
  button('Reset all settings',()=>{if(confirm('Reset settings? Progress, favourites and history are kept.')){Object.keys(localStorage).filter(k=>!DATA_KEYS.includes(k)).forEach(k=>localStorage.removeItem(k));location.reload()}});
  $('#find').oninput=e=>{const s=e.target.value.toLowerCase();M.querySelectorAll('article').forEach(a=>{const all=a.querySelector('h2').textContent.toLowerCase().includes(s);let any=false;[...a.children].slice(1).forEach(x=>{const hit=all||x.textContent.toLowerCase().includes(s);x.hidden=!hit;any||=hit});a.hidden=!any})}}
 applyPrefs();if(T)show(page);

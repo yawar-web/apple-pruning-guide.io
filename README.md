@@ -37,3 +37,6 @@ Put WebP files (about 40 KB) in images/: hero-orchard, hero-orchard-2, hero-orch
 
 ## Online assistant
 Create a Cloudflare Worker, paste worker.js, add the secret ANTHROPIC_API_KEY, deploy, then put its https address in AI_URL in config.js and raise the cache name. Set a spending limit: the origin check does not stop a determined misuser. API use costs money.
+
+## Weather
+Uses Open-Meteo, no API key. Its free service is for non-commercial use with attribution; for commercial use check their terms. Task rules are in tasksFor() in weather.js: ask a local expert to adjust the limits.
