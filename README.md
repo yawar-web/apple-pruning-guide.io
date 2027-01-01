@@ -24,3 +24,10 @@ In the repository: Add file > Upload files, drag in the unzipped contents (keep 
 
 ## Phone number
 Search v3.js for PHONE PLACEHOLDER and replace the marked text.
+
+## Adding products (owner)
+1. On GitHub open data/products.json and press the pencil. Copy a SAMPLE entry, give it a new id, and delete the "sample" field. Entries with "sample": true stay hidden.
+2. Copy names, dose text, waiting period and re-entry time exactly from the label, and fill in source. "calc" is the label dose as numbers: amount, unit (g or ml), per (1, 10 or 100 litres). Leave amount null if the label gives it another way.
+3. Label photos: upload to data/products/ and set "photo":"data/products/name.jpg". Add that path to "files" in data/manifest.json with number 1.
+4. In data/manifest.json raise "version", raise the number beside every file you changed, and edit the "new" text. Commit.
+Changes to code (not data) also need a new cache name in sw.js.

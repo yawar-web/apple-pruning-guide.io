@@ -1,0 +1,4 @@
+{"products":[
+{"id":"sample-a","sample":true,"name":"SAMPLE product A","brand":"SAMPLE brand","type":"fungicide","problem":"SAMPLE problem","crops":["apple"],"stages":"SAMPLE stage","form":"powder","packs":"SAMPLE","photo":"","labelDose":"SAMPLE: copy the exact label text","calc":{"amount":null,"unit":"g","per":100},"waiting":"SAMPLE","reentry":"SAMPLE","safety":"SAMPLE","source":"SAMPLE"},
+{"id":"sample-b","sample":true,"name":"SAMPLE product B","brand":"SAMPLE brand","type":"insecticide","problem":"SAMPLE problem","crops":["vegetables"],"stages":"SAMPLE stage","form":"liquid","packs":"SAMPLE","photo":"","labelDose":"SAMPLE: copy the exact label text","calc":{"amount":null,"unit":"ml","per":1},"waiting":"SAMPLE","reentry":"SAMPLE","safety":"SAMPLE","source":"SAMPLE"}
+]}

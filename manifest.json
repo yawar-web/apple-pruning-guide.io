@@ -1,1 +1,1 @@
-{"name": "Apple Pruning Guide", "short_name": "Pruning", "start_url": "./", "display": "standalone", "background_color": "#f3f8ee", "theme_color": "#8f1d17", "icons": [{"src": "192.png", "sizes": "192x192", "type": "image/png"}, {"src": "512.png", "sizes": "512x512", "type": "image/png"}]}
+{"version":1,"new":{"en":"Products library added.","hi":"उत्पाद सूची जोड़ी गई।","ur":"مصنوعات کی فہرست شامل کی گئی۔"},"files":{"data/products.json":1}}
