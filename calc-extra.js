@@ -11,3 +11,7 @@ add('button',()=>{try{delete localStorage.hist}catch{}draw()}).textContent='Clea
 m.append(list);draw()}
 applyPrefs();if(pref('tank')&&!$('#tank').value)$('#tank').value=pref('tank');
 if(!new URLSearchParams(location.search).get('dose'))$('#du').value=pref('dunit','g 1');run();
+// Dilution ratio, and the reverse sum: how much water a given amount of product needs.
+{const box=document.createElement('article');box.innerHTML='<p id="ratio"></p><h2>I have this much product</h2><input id="have" type="number" min="0" step="any" aria-label="Product amount in g or ml" placeholder="g or ml"><p id="need"></p>';$('#out').after(box);
+const upd=()=>{const d=+$('#dose').value,[u,p]=$('#du').value.split(' '),h=+$('#have').value;$('#ratio').textContent=d>0?(u=='ml'?`Dilution ratio (product : water) 1 : ${Math.round(1000*p/d)}`:`Dilution: 1 g in ${+(p/d).toFixed(2)} L of water`):'';$('#need').textContent=d>0&&h>0?`Water needed: ${+(h*p/d).toFixed(1)} L`:''};
+['input','click','change'].forEach(e=>$('main').addEventListener(e,upd));upd()}

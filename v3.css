@@ -28,3 +28,4 @@ body.bold{font-weight:700}body.wide-lines{line-height:2.1}body.serif{font-family
 .set{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;min-height:48px}.set small{width:100%}.set input[type=checkbox]{width:28px;height:28px;min-width:28px}
 input[type=file],input[type=range]{width:100%;min-width:0}
 .ic{width:28px;height:28px;display:block;margin:auto}.photo .ic{margin:0 0 4px}#wx input:not([type]){width:100%;margin-bottom:8px}#wx button{margin-inline-end:8px}
+.heroph{background:url(images/hero.svg) center/cover}textarea,select,input{max-width:100%}article input:not([type=checkbox]):not([type=range]){margin-bottom:8px}
