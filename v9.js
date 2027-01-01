@@ -1,5 +1,5 @@
 // Platform layer: new name, nested crops, pruning section, calendar, spray log, own products.
-const APP='Himalayan Orchard and Farm Assistant';document.title=APP;
+const APP='bagwan';document.title=APP;
 const hb=document.querySelector('header b');if(hb)hb.lastChild.textContent=' '+APP;
 DATA_KEYS.push('spraylog','myprod','owmkey');
 // Remedies: field hygiene first, then biological, a chemical TYPE last.
