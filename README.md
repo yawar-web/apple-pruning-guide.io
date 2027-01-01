@@ -31,3 +31,9 @@ Search v3.js for PHONE PLACEHOLDER and replace the marked text.
 3. Label photos: upload to data/products/ and set "photo":"data/products/name.jpg". Add that path to "files" in data/manifest.json with number 1.
 4. In data/manifest.json raise "version", raise the number beside every file you changed, and edit the "new" text. Commit.
 Changes to code (not data) also need a new cache name in sw.js.
+
+## Home photos
+Put WebP files (about 40 KB) in images/: hero-orchard, hero-orchard-2, hero-orchard-3, pruning, vegetables, products, calendar, spray, calculator, photo-check, help, updates, settings, lesson-01 to lesson-10 (extra lesson photos: lesson-01-2, lesson-01-3). Use only photos you took or may legally use. After replacing a photo, raise the cache name in sw.js.
+
+## Online assistant
+Create a Cloudflare Worker, paste worker.js, add the secret ANTHROPIC_API_KEY, deploy, then put its https address in AI_URL in config.js and raise the cache name. Set a spending limit: the origin check does not stop a determined misuser. API use costs money.

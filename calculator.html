@@ -20,4 +20,4 @@ all('[data-dose]').forEach(b=>b.onclick=()=>{$('#dose').value=b.dataset.dose;$('
 $('main').oninput=()=>{run();const v=$('#cv').value,[k,u]=$('#cu').value.split(' ');$('#cr').textContent=v===''||v<0?'':+(v*k).toFixed(3)+' '+u};
 $('#l').onchange=e=>{c=e.target.value;try{localStorage.lang=JSON.stringify(c)}catch{}lang()};
 $('#say').onclick=()=>{if(!window.speechSynthesis)return;speechSynthesis.cancel();const m=new SpeechSynthesisUtterance([t[5],t[6],$('#out').innerText].join(' '));m.lang={en:'en-IN',hi:'hi-IN'}[c]||'ur-PK';speechSynthesis.speak(m)};
-lang();navigator.serviceWorker?.register('sw.js');</script><script src="calc-extra.js"></script></body></html>
+lang();navigator.serviceWorker?.register('sw.js');</script><script src="prefs.js"></script><script src="calc-extra.js"></script></body></html>

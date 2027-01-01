@@ -25,7 +25,7 @@ if(p=='veg'||p=='spray')M.insertAdjacentHTML('afterbegin',`<article class="stop"
 if(p=='veg')M.insertAdjacentHTML('beforeend','<p>Spray by type only, when a problem is seen: fungicide for diseases, insecticide for insects.</p>');
 if(p=='spray')for(let i=6;i<14;i++){const d=art(n+i),b=el('<button class="wide">🧮 Calculator</button>');b.onclick=()=>location.href='calculator.html';d.append(b);M.append(d)}
 if(p=='calendar')M.insertAdjacentHTML('beforeend','<h2>Vegetable calendar</h2>'+MONTHS.map((_,i)=>`<p dir="ltr"><b>${mon(i+1)}</b>: ${vegJobs(i+1).join(', ')||'planning'}</p>`).join(''))};
-const head=document.querySelector('header');head.querySelector('b').innerHTML='<img src="images/logo.svg" width="40" height="40" alt=""> Apple Pruning Guide';
+const head=document.querySelector('header');head.querySelector('b').innerHTML='<img src="logo.svg" width="40" height="40" alt=""> Apple Pruning Guide';
 const sp=document.createElement('button');sp.textContent='🔊';sp.setAttribute('aria-label','Read this page');sp.onclick=()=>say($('#main').innerText.slice(0,1500));head.append(sp);
-if(!sessionStorage.splash){sessionStorage.splash=1;const s=document.createElement('div');s.id='splash';s.innerHTML='<img src="images/logo.svg" width="160" height="160" alt="">';document.body.append(s);setTimeout(()=>s.remove(),1200)}
+if(!sessionStorage.splash){sessionStorage.splash=1;const s=document.createElement('div');s.id='splash';s.innerHTML='<img src="logo.svg" width="160" height="160" alt="">';document.body.append(s);setTimeout(()=>s.remove(),1200)}
 if(T)show(page);
